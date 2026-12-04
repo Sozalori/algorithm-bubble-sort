@@ -8,6 +8,21 @@
 
 // Start coding here
 
+
+function sortedByScore(student) {
+  const n = student.length
+  for (let i = 0; i < n-1; i++) {
+    for (let j = 0; j < n-1; j++) {
+      if (student[j].score < student[j+1].score) {
+        let temp = student[j].score;
+        student[j].score = student[j+1].score;
+        student[j+1].score = temp;
+      }
+    }
+  }
+  return student
+}
+
 const studentsInfo = [
   { firstname: "John", lastname: "Doe", score: 85 },
   { firstname: "Jane", lastname: "Smith", score: 92 },
